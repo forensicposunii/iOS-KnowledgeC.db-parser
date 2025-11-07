@@ -39,10 +39,12 @@ The output is a normalized SQLite database designed for quick filtering, timelin
 ### Requirements
 ```bash
 pip install pandas
+```
 
-### Run Examples
+### Run Example
 ```bash
 python kc_to_sqlite.py --in "D:\KnowledgeC.db" --out "D:\KnowledgeC_parsed.sqlite"
+```
 
 This command converts the original KnowledgeC.db into a new SQLite file (KnowledgeC_parsed.sqlite)
 with normalized timestamps (UTC/KST) and event duration information.
